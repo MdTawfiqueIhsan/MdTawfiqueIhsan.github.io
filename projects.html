@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Md. Tawfique Ihsan</title>
+  <meta name="description" content="Engineering design and manufacturing projects by Md. Tawfique Ihsan.">
+  <meta property="og:title" content="Projects | Md. Tawfique Ihsan">
+  <meta property="og:description" content="Engineering design and manufacturing projects by Md. Tawfique Ihsan.">
+  <meta property="og:image" content="assets/img/profile.jpg">
+  <link rel="icon" href="assets/img/favicon.png">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches))
+          document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="blobs" aria-hidden="true"><span></span><span></span></div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="./"><span class="full">Md. Tawfique Ihsan</span><span class="short">M. T. Ihsan</span></a>
+      <div class="nav-links">
+        <a href="./">About</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="experience.html">Experience</a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><span class="icon icon-moon" data-icon="moon"></span><span class="icon icon-sun" data-icon="sun"></span></button>
+      </div>
+      <div class="nav-mobile">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><span class="icon icon-moon" data-icon="moon"></span><span class="icon icon-sun" data-icon="sun"></span></button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu"><span class="icon" data-icon="menu"></span></button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="./">About</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="experience.html">Experience</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container narrow">
+      <h1 class="page-title">Projects</h1>
+      <p class="lead">Engineering design and manufacturing projects from my undergraduate studies at BUET.
+        Code for research and personal projects is on <a href="https://github.com/MdTawfiqueIhsan" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+
+      <div class="glass-panel entries">
+        <article class="project">
+          <img src="assets/img/veggie-slice.jpg" alt="Veggie-Slice dual-sided vegetable cutter prototype" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/MdTawfiqueIhsan/Vegi-Slice-Dual-Sided-Vegetable-Cutter" target="_blank" rel="noopener noreferrer">Veggie-Slice: Dual-Sided Vegetable Cutter</a></h3>
+            <p class="meta">Product Design &amp; Manufacturing · BUET</p>
+            <p>Took a consumer product from concept to working prototype: ideation, CAD modeling, material selection,
+              design for manufacturability, and fabrication. The design combines versatile dual-sided cutting with an
+              ergonomic handle, durable materials, and easy cleaning, and the prototype includes semi-automated features.</p>
+            <div class="chips"><span class="chip">Prototyping</span><span class="chip">DFM</span><span class="chip">CAD</span></div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/img/abb-irb6700.jpg" alt="CATIA model of the ABB IRB 6700 industrial robot" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/MdTawfiqueIhsan/ABB-IRB-6700-Design-Catia-V5-" target="_blank" rel="noopener noreferrer">ABB IRB 6700: 6-Axis Industrial Robot Model</a></h3>
+            <p class="meta">CATIA V5 CAD Design · BUET</p>
+            <p>Full part and assembly model of a six-axis industrial robotic arm in CATIA V5, with attention to
+              component fit, joint kinematics, and a streamlined assembly structure.</p>
+            <div class="chips"><span class="chip">CATIA V5</span><span class="chip">Assembly design</span></div>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/img/peacemaker.jpg" alt="SolidWorks render of the tracked vehicle model" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/MdTawfiqueIhsan/The-Peacemaker-Mad-Max-Inspired-SolidWorks-Model" target="_blank" rel="noopener noreferrer">&ldquo;Peacemaker&rdquo; Tracked Vehicle</a></h3>
+            <p class="meta">SolidWorks CAD Design · BUET</p>
+            <p>Detailed SolidWorks model of the tracked vehicle from <em>Mad Max: Fury Road</em>, built as a multi-part
+              assembly with optimized component fit, production-ready specifications, and rendered visualizations.</p>
+            <div class="chips"><span class="chip">SolidWorks</span><span class="chip">Rendering</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>&copy; <span data-year>2026</span> Md. Tawfique Ihsan</div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

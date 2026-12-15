@@ -1,0 +1,3 @@
+# LaTeX source and build output (keep resume source private)
+*.tex
+build/

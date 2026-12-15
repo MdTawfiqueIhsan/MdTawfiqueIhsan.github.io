@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Md. Tawfique Ihsan</title>
+  <meta name="description" content="Research and publications of Md. Tawfique Ihsan.">
+  <meta property="og:title" content="Research | Md. Tawfique Ihsan">
+  <meta property="og:description" content="Research and publications of Md. Tawfique Ihsan.">
+  <meta property="og:image" content="assets/img/profile.jpg">
+  <link rel="icon" href="assets/img/favicon.png">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches))
+          document.documentElement.classList.add("dark");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="blobs" aria-hidden="true"><span></span><span></span></div>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="./"><span class="full">Md. Tawfique Ihsan</span><span class="short">M. T. Ihsan</span></a>
+      <div class="nav-links">
+        <a href="./">About</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><span class="icon icon-moon" data-icon="moon"></span><span class="icon icon-sun" data-icon="sun"></span></button>
+      </div>
+      <div class="nav-mobile">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><span class="icon icon-moon" data-icon="moon"></span><span class="icon icon-sun" data-icon="sun"></span></button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu"><span class="icon" data-icon="menu"></span></button>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="./">About</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container narrow">
+      <h1 class="page-title">Research</h1>
+      <p class="lead">I work on data-driven methods for industrial systems, combining industrial engineering
+        (operations research, quality control, supply chain, manufacturing) with modern machine learning,
+        in particular deep generative models.</p>
+
+      <h2 class="section-title">Publications</h2>
+      <div class="glass-panel entries">
+        <article class="pub">
+          <h3>Boosting Predictive Performance on Tabular Data through Data Augmentation with Latent-Space Flow-Based Diffusion</h3>
+          <p class="authors"><strong>M. T. Ihsan</strong>, et al.</p>
+          <p class="venue">Manuscript in preparation · 2025</p>
+          <div class="chips">
+            <span class="chip">Undergraduate thesis</span>
+            <!-- Add links when available:
+            <a class="chip" href="#">arXiv</a>
+            <a class="chip" href="#">Code</a>
+            -->
+          </div>
+        </article>
+      </div>
+
+      <h2 class="section-title section-gap">Research Projects</h2>
+      <div class="glass-panel entries">
+        <article class="entry">
+          <div class="entry-grid">
+            <img class="logo" src="assets/img/logo-buet.png" alt="BUET logo">
+            <div>
+              <div class="entry-head">
+                <h3>Latent-Space Flow-Based Diffusion for Tabular Data Augmentation</h3>
+                <span class="date-text">2025</span>
+              </div>
+              <p class="meta"><strong>Undergraduate Thesis</strong> · Dept. of Industrial and Production Engineering, BUET ·
+                Advisors: <a href="https://ipe.buet.ac.bd/faculty/dr-abdullahil-azeem-1" target="_blank" rel="noopener noreferrer">Dr. Abdullahil Azeem</a>,
+                <a href="https://www.imtiazahmedavi.com/" target="_blank" rel="noopener noreferrer">Dr. Imtiaz Ahmed</a></p>
+              <ul class="desc">
+                <li>Investigated flow-based diffusion models for augmenting imbalanced tabular datasets through minority-class oversampling.</li>
+                <li>Developed novel ensemble augmentation methods in learned latent spaces, comparing autoencoder, PCA, and transformer-based encoders.</li>
+                <li>Evaluated augmented data on downstream classification and regression tasks across multiple models, benchmarking against existing augmentation techniques.</li>
+                <li>Studied privacy preservation in the latent space while maintaining statistical fidelity to the original data.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-grid">
+            <img class="logo fill" src="assets/img/logo-wvu.png" alt="West Virginia University logo">
+            <div>
+              <div class="entry-head">
+                <h3>Industrial Energy and Waste Assessments</h3>
+                <span class="date-text">Aug 2026 – Present</span>
+              </div>
+              <p class="meta"><strong>WVU Pollution Prevention (P2) Program</strong> · EPA- and USDA-funded</p>
+              <p class="desc">On-site assessments of small and medium-sized manufacturers across West Virginia, using
+                facility baseline data to identify and quantify opportunities for energy efficiency and waste reduction.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>&copy; <span data-year>2026</span> Md. Tawfique Ihsan</div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
